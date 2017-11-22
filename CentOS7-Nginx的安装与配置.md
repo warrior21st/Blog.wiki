@@ -11,8 +11,9 @@
 	./configure --prefix=/usr/local/nginx-1.8.0 \--with-http_ssl_module --with-http_spdy_module \--with-http_stub_status_module --with-pcre
 	make && make install 
 
-#### nginx.conf
-
+#### 编辑 nginx.conf
+	vi /usr/local/nginx-1.8.0/conf/nginx.conf
+#### 内容如下
 	#user  nobody;
 	worker_processes  1;
 	
