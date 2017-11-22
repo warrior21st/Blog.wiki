@@ -13,7 +13,7 @@
 
 #### 编辑 nginx.conf
 	vi /usr/local/nginx-1.8.0/conf/nginx.conf
-#### 内容如下
+#### nginx.conf内容如下
 	#user  nobody;
 	worker_processes  1;
 	
